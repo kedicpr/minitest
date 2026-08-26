@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  background: #1a1a2e;
+  color: #e4e6eb;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Кастомный скроллбар */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #16213e; }
+::-webkit-scrollbar-thumb { background: #2a3655; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #3a4a70; }
+
+/* Анимация появления строк стакана */
+@keyframes flashGreen {
+  0% { background-color: rgba(22, 199, 132, 0.3); }
+  100% { background-color: transparent; }
+}
+@keyframes flashRed {
+  0% { background-color: rgba(234, 57, 67, 0.3); }
+  100% { background-color: transparent; }
+}
+.flash-buy { animation: flashGreen 0.6s ease-out; }
+.flash-sell { animation: flashRed 0.6s ease-out; }
